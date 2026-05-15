@@ -1,0 +1,32 @@
+{
+    "GTA": [
+        "GTA",
+        "Rol",
+        false
+    ],
+    "LOL": [
+        "LOL",
+        "Rol",
+        false
+    ],
+    "Valorant": [
+        "Valorant",
+        "Shooter",
+        false
+    ],
+    "Halo": [
+        "Halo",
+        "Shooter",
+        false
+    ],
+    "Obscure": [
+        "Obscure",
+        "Terror",
+        false
+    ],
+    "a": [
+        "a",
+        "a",
+        false
+    ]
+}
